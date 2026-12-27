@@ -1,0 +1,17 @@
+[project]
+name = "livecopilot"
+version = "0.1.0"
+description = "Realtime AI interview copilot for Windows: system-audio transcription, streaming answers, screenshot solving, capture-excluded overlay"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6",
+    "requests>=2.31",
+    "websocket-client>=1.7",
+    "numpy>=1.26",
+    "pyaudiowpatch>=0.2.12; sys_platform == 'win32'",
+    "keyboard>=0.13.5; sys_platform == 'win32'",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
